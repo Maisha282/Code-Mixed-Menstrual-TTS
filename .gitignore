@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Model checkpoints and external libraries (download or train them; see README)
+Model_Sparktts/model/*
+!Model_Sparktts/model/assets/
+Model_Sparktts/model/assets/*
+!Model_Sparktts/model/assets/tts_utils.py
+Model_VoxCPM/VoxCPM/
+Model_VoxCPM/*.bin
+Model_VoxCPM/*.pth
+Model_VoxCPM/*.safetensors
+Model_VoxCPM/config.json
+Model_VoxCPM/tokenizer*.json
+Model_VoxCPM/special_tokens_map.json
+Model_VoxCPM/lora/*.safetensors
+Model_VoxCPM/assets/
+Model_VoxCPM/README.md
+Model_VoxCPM/.gitattributes
+Model_VoxCPM/.cache/
+Model_VoxCPM_empathy/
+Empathy/results/
+Empathy/gate_model/
+Empathy/models/
+Empathy/references/
+Empathy/label_cache/
+
+# Training data, training artefacts and generated outputs
+Spark-TTS-0.5B/
+trained_model/
+spark_dataset_tokens.json
+base_model/
+Training/checkpoints/
+Dataset/Train/
+outputs/
+Model_VoxCPM/outputs/
+Model_VoxCPM/empathy_data/
+*.wav
